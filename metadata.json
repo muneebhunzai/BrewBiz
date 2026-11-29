@@ -1,0 +1,6 @@
+{
+  "name": "Coffee Shop Owner Copilot",
+  "description": "Comprehensive coffee shop management suite and real-time voice AI assistant powered by Gemini Live API for coffee shop owners and baristas.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
